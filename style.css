@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4fa;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(120deg,#075985,#0284c7);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    padding: 13px;
+    width: 70%;
+    max-width: 350px;
+    border: 1px solid #bbb;
+    border-radius: 7px;
+}
+
+button {
+    background: #0284c7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #075985;
+}
+
+h2 {
+    color: #075985;
+    margin-top: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #e0f2fe;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 15px;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+.chart-box {
+    background: #f8fafc;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+    height: 300px;
+}
+
+.forecast-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #075985;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f0f9ff;
+}
+
+.notice {
+    background: #fff7ed;
+    padding: 15px;
+    margin-top: 25px;
+    border-left: 5px solid #f59e0b;
+}
+
+footer {
+    background: #075985;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+
+    .container {
+        padding: 12px;
+        margin: 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    input {
+        width: 100%;
+    }
+
+}
